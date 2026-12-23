@@ -1,0 +1,379 @@
+/* =================================
+   TaskFlow Pro - Main Styles
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fa;
+    color: #243247;
+    line-height: 1.5;
+}
+
+/* Header */
+
+header {
+    background: #172b4d;
+    color: #ffffff;
+    padding: 24px 7%;
+    border-bottom: 3px solid #3b82f6;
+}
+
+header h1 {
+    font-size: 28px;
+    font-weight: 650;
+    letter-spacing: 0.3px;
+    margin-bottom: 4px;
+}
+
+header p {
+    color: #c4d0df;
+    font-size: 14px;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Main layout */
+
+main {
+    max-width: 1180px;
+    margin: 32px auto;
+    padding: 0 22px;
+}
+
+/* Dashboard statistics */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 26px;
+}
+
+.stat-card {
+    background: #ffffff;
+    padding: 23px;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(25, 42, 70, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(25, 42, 70, 0.08);
+}
+
+.stat-card span {
+    color: #718096;
+    font-size: 14px;
+}
+
+.stat-card h2 {
+    font-size: 31px;
+    margin-top: 10px;
+    color: #2864c5;
+    font-weight: 650;
+}
+
+/* General panels */
+
+.panel {
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(25, 42, 70, 0.04);
+}
+
+.panel h2 {
+    color: #23344d;
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Form controls */
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d7dee8;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #243247;
+    background: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #3978d7;
+    box-shadow: 0 0 0 3px rgba(57, 120, 215, 0.10);
+}
+
+textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    color: #43536a;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-row {
+    display: flex;
+    gap: 14px;
+}
+
+/* Buttons */
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 7px;
+    background: #2864c5;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease,
+        transform 0.2s ease;
+}
+
+button:hover {
+    background: #1e50a3;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.secondary {
+    background: #64748b;
+}
+
+.secondary:hover {
+    background: #475569;
+}
+
+/* Task filters */
+
+.filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 13px;
+}
+
+.filters input,
+.filters select {
+    margin-bottom: 0;
+}
+
+/* Task cards */
+
+.task-card {
+    background: #ffffff;
+    border: 1px solid #e1e7ef;
+    border-left: 4px solid #3978d7;
+    border-radius: 9px;
+    padding: 19px;
+    margin-bottom: 15px;
+    transition: box-shadow 0.2s ease;
+}
+
+.task-card:hover {
+    box-shadow: 0 4px 12px rgba(25, 42, 70, 0.07);
+}
+
+.task-card h3 {
+    color: #23344d;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.task-card p {
+    color: #68778c;
+    font-size: 14px;
+    margin-bottom: 9px;
+    overflow-wrap: anywhere;
+}
+
+/* Task actions */
+
+.task-actions {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 13px;
+}
+
+.task-actions button {
+    font-size: 13px;
+    padding: 9px 15px;
+}
+
+.edit-btn {
+    background: #16766e;
+}
+
+.edit-btn:hover {
+    background: #105d56;
+}
+
+.delete-btn {
+    background: #c94444;
+}
+
+.delete-btn:hover {
+    background: #a93232;
+}
+
+.status-select {
+    max-width: 185px;
+    margin: 10px 0 0;
+}
+
+/* Empty state */
+
+.empty {
+    color: #78869a;
+    padding: 22px 0;
+    text-align: center;
+}
+
+/* Authentication */
+
+.auth-container {
+    max-width: 430px;
+    margin: 75px auto;
+    padding: 32px;
+    background: #ffffff;
+    border: 1px solid #e5eaf1;
+    border-radius: 11px;
+    box-shadow: 0 5px 20px rgba(25, 42, 70, 0.07);
+}
+
+.auth-container h2 {
+    color: #172b4d;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.auth-container button {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
+.auth-container p {
+    margin-top: 13px;
+    color: #718096;
+    text-align: center;
+    font-size: 14px;
+}
+
+.auth-container a {
+    color: #2864c5;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-container a:hover {
+    text-decoration: underline;
+}
+
+.auth-message {
+    margin-bottom: 13px;
+    color: #c94444;
+    font-size: 14px;
+}
+
+/* Utility */
+
+.hidden {
+    display: none;
+}
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+    .dashboard {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filters {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 550px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    main {
+        margin: 22px auto;
+        padding: 0 14px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr 1fr;
+        gap: 11px;
+    }
+
+    .stat-card {
+        padding: 16px;
+    }
+
+    .stat-card h2 {
+        font-size: 25px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .auth-container {
+        margin: 35px 15px;
+        padding: 25px;
+    }
+
+    .top-bar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
